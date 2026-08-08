@@ -28,7 +28,7 @@ function Footer() {
 
 
         <a
-          href="https://github.com/kavyaamullapudi"
+          href="https://github.com/kothamasuvyshnavi2326-gif"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -38,7 +38,7 @@ function Footer() {
 
 
         <a
-          href="https://www.linkedin.com/in/kavya-mullapudi-8588b6380"
+           href="https://www.linkedin.com/in/rama-kothamasu-970b45380"
           target="_blank"
           rel="noopener noreferrer"
         >
