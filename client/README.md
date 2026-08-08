@@ -32,11 +32,11 @@ A full-stack portfolio website developed to showcase my skills, projects, and co
 
 ## Live Demo
 
-https://portfolio-client-uwxw-n3czcgdjs-kavya-2a66.vercel.app/
+https://portfolio-eight-gray-94.vercel.app
 
 ## Author
 
-Kavya Mullapudi
+vyshnavi 
 
 ## Screenshots
 
