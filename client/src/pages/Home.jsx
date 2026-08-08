@@ -22,7 +22,7 @@ function Home() {
       >
 
         <h1>
-          Hello, I'm Kavya
+          Hello, I'm vyshnavi
         </h1>
 
 
