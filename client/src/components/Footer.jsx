@@ -20,7 +20,7 @@ function Footer() {
 
 
       <p>
-        © 2026 Kavya. All Rights Reserved.
+        © 2026 vyshnavi. All Rights Reserved.
       </p>
 
 
